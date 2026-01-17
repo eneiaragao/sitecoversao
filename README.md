@@ -23,16 +23,20 @@ The only requirement is having Node.js & npm installed - [install with nvm](http
 Follow these steps:
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+# Passo 1: Clone o repositório usando a URL do Git do projeto.
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+git clone <SUA_URL_DO_GIT>
 
-# Step 3: Install the necessary dependencies.
+# Passo 2: Navegue até o diretório do projeto.
+
+cd <NOME_DO_SEU_PROJETO>
+
+# Passo 3: Instale as dependências necessárias.
+
 npm i
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# Passo 4: Inicie o servidor de desenvolvimento com recarregamento automático e pré-visualização instantânea.
+
 npm run dev
 ```
 
